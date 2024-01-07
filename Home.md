@@ -233,6 +233,7 @@ TodoItem, TodoList, Todos 총 3가지의 컴포넌트 작성</br>
 - useCallback 메모이제이션될 콜백 함수, 즉 이미 생성된 함수를 반환하는 리액트 훅
 
 ## useSelector 최적화
+[참고문서](https://jinhyukoo.github.io/web/2021/04/15/React%EB%A0%8C%EB%8D%94%EB%A7%81%EA%B4%80%EB%A0%A8%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0.html)
 
 **컨테이너 컴포넌트에서는 어떤 것들을 검토해야 하는가?**</br>
 Highlight updates 기능을 사용하기 위해 React개발자 도구를 구글 확장 프로그램에 추가해야 된다. </br>

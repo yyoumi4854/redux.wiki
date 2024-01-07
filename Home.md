@@ -240,7 +240,7 @@ Highlight updates 기능을 사용하기 위해 React개발자 도구를 구글 
 </br>
 
 components에서 옵션 클릭 -> Highlight update 기능 체크
-![Alt text](image.png)
+![image](https://github.com/yyoumi4854/redux/assets/64270940/c5826445-3f9a-4927-8678-30a64bdb44f6)
 
 그리고 나서 +, - 눌러보면 하단의 할 일 목록이 리렌더링되지 않지만</br>
 **할 일 목록의 항목을 토클 할 때에는 카운터가 리렌더링되는 것을 확인**
